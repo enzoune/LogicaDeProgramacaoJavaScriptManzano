@@ -1,0 +1,1 @@
+document.getElementById("apresentacao").innerText = "Esta página reúne resoluções práticas dos desafios de lógica da apostila Faccat. Desenvolvido em JavaScript, o projeto documenta o processo de decomposição de problemas complexos em soluções algorítmicas limpas, eficientes e de alto desempenho."

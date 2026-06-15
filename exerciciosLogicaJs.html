@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Exercícios realizados em JavaScript da Apostila Faccat e Manzano">
+    <meta name="keywords" content="Exercícios, JavaScript, Faccat, Manzano">
+    <meta name="author" content="Enzo Hideaki Une">
+    <meta name="robots" content="index, follow">
+
+    <title>Exercícios em JavaScript</title>
+
+    <link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/exerciciosLogicaJs.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Exercícios JS</h1>
+            </div>
+            <div class="navbar">
+                <ul>
+                    <a href="index.html">
+                        <li>Início</li>
+                    </a>
+                    <a href="exerciciosLogicaJs.html">
+                        <li>Exercícios</li>
+                    </a>
+                    <!-- <a href="#">
+                        <li>Sobre</li>
+                    </a> -->
+                    <a href="contato.html">
+                        <li>Contato</li>
+                    </a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 01</h2>
+                <p>Ler uma temperatura em graus Fahrenheit e apresentá-la convertida em graus Celsius.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio01()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 02</h2>
+                <p>Calcular e apresentar o valor do volume de uma lata de óleo.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio02()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 03</h2>
+                <p>Ler quatro números inteiros e apresentar o resultado da adição e multiplicação, baseando-se na distributiva.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio03()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 04</h2>
+                <p>Elaborar um programa que calcule e apresente o volume de uma caixa retangular.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio04()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 05</h2>
+                <p>Ler dois inteiros e imprimir o resultado do quadrado da diferença do primeiro valor pelo segundo.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio05()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 06</h2>
+                <p>Elaborar um programa que efetue a apresentação do valor da conversão em real de um valor lido em dólar.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio06()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 07</h2>
+                <p>Elaborar um programa que efetue a apresentação do valor da conversão em dólar de um valor lido em real.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio07()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 08</h2>
+                <p>Lê três valores e apresente como resultado final à soma dos quadrados dos três valores lidos.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio08()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 09</h2>
+                <p>Lê três valores e apresente como resultado final o quadrado da soma dos três valores lidos.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio09()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 10</h2>
+                <p>Ler dois valores numéricos inteiros e apresentar o resultado da diferença do maior pelo menor valor.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio10()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 11</h2>
+                <p>Efetuar a leitura de um valor inteiro positivo ou negativo e apresentar o módulo de um número fornecido.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio11()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 12</h2>
+                <p>Efetuar a leitura de três valores e efetuar o cálculo da equação completa de segundo grau.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio12()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 13</h2>
+                <p>Efetuar a leitura de quatro números inteiros e apresentar os números que são divisíveis por 2 e 3.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio13()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 14</h2>
+                <p>Efetuar a leitura de cinco números inteiros e identificar o maior e o menor valores.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio14()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 15</h2>
+                <p>Lê um valor entre de 1 a 9. Após o valor fornecido, o programa deverá indicar se está dentro da faixa permitida ou não.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio15()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 16</h2>
+                <p>Lê um determinado valor inteiro, e efetue a sua apresentação, caso o valor não seja maior que três.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio16()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 17</h2>
+                <p>Elaborar um programa que efetue a leitura do nome e do sexo de uma pessoa, apresentando com saída uma saudação.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio17()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 18</h2>
+                <p>Apresentar os resultados de uma tabuada de multiplicar (de 1 até 10) de um número qualquer.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio18()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 19</h2>
+                <p>Apresentar o total da soma obtida dos cem primeiros números inteiros (1+2+3+4+...+98+99+100).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio19()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 20</h2>
+                <p>Elaborar um programa que apresente no final o somatório dos valores pares existentes na faixa de 1 até 500.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio20()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 21</h2>
+                <p>Apresentar todos os valores numéricos inteiros ímpares situados na faixa de 0 a 20.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio21()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 22</h2>
+                <p>Apresentar os resultados das potências de 3, variando do expoente 0 até o expoente 15.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio22()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 23</h2>
+                <p>Apresenta como resultado o valor de uma potência de uma base qualquer elevada a um expoente qualquer.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio23()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 24</h2>
+                <p>Escreva um programa que apresente a série de Fibonacci até o décimo quinto termo.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio24()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 25</h2>
+                <p>Elaborar um programa que apresente os valores de conversão de graus Celsius em Fahrenheit, de 10 em 10 graus.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio25()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 26</h2>
+                <p>Lê 10 valores numéricos e apresente no final o total do somatório e a média aritmética dos valores lidos.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio26()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 27</h2>
+                <p>Apresenta os resultados da soma e da média aritmética dos valores pares situados na faixa numérica de 50 a 70.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio27()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 28</h2>
+                <p>Elaborar um programa que possibilite calcular a área total de uma residência</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio28()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 29</h2>
+                <p>Lê valores positivos inteiros até que um valor negativo seja informado. Ao final apresenta o maior e o menor valor informado.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio29()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 30</h2>
+                <p>Apresentar todos os números divisíveis por 4 que sejam menores que 200.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio30()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 31</h2>
+                <p>Efetue o cálculo e no final apresente o somatório do número de grãos de trigo que se pode obter num tabuleiro de xadrez</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio31()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 32</h2>
+                <p>Crie um algoritmo que resolva o fatorial de um número qualquer.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio32()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 33</h2>
+                <p>Lê 15 valores numéricos inteiros e no final apresente o total do somatório da fatorial de cada valor lido.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio33()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 34</h2>
+                <p>Lê valores e apresente no final o total do somatório, a média aritmética e o total de valores lido.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio34()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 35</h2>
+                <p>Elaborar um programa que apresente como resultado o valor do fatorial dos valores ímpares situados na faixa numérica de 1 a 10.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio35()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 36</h2>
+                <p>Lê valores positivos inteiros até que um valor negativo seja informado. Apresentar o maior e o menor valores informados pelo usuário (Utilizar do-while).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio36()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 37</h2>
+                <p>Elaborar um programa que apresente o resultado inteiro da divisão de dois números quaisquer sem utilizar o operador "/".</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio37()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 38</h2>
+                <p>Apresentar o total da soma obtida dos cem primeiros números inteiros (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio38()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 39</h2>
+                <p>Apresentar os resultados de uma tabuada de multiplicar de um número qualquer (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio39()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 40</h2>
+                <p>Apresenta o somatório dos valores pares existentes na faixa de 1 até 500 (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio40()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 41</h2>
+                <p>Apresentar todos os números divisíveis por 4 que sejam menores que 200 (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio41()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 42</h2>
+                <p>Apresentar os resultados das potências de 3, variando do expoente 0 até o expoente 15 (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio42()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 43</h2>
+                <p>Apresenta como resultado o valor de uma potência de uma base qualquer elevada a um expoente qualquer (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio43()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 44</h2>
+                <p>Escreva um programa que apresente a série de Fibonacci até o décimo quinto termo (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio44()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 45</h2>
+                <p>Apresenta os valores de conversão de graus Celsius em Fahrenheit, de 10 em 10 graus (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio45()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 46</h2>
+                <p>Apresenta como resultado o valor do fatorial dos valores ímpares situados na faixa numérica de 1 a 10 (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio46()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 47</h2>
+                <p>Ler 10 elementos de uma matriz tipo vetor e apresentá-los (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio47()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 48</h2>
+                <p>Apresentar os quadrados dos números inteiros de 15 a 200 (laço for).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio48()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 49</h2>
+                <p>Apresentar os quadrados dos números inteiros de 15 a 200 (do-while).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio49()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 50</h2>
+                <p>Criar um algoritmo que efetue o cálculo de uma prestação em atraso.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio50()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 51</h2>
+                <p>Criar um algoritmo que diz o dia da semana (if ternário).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio51()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 52</h2>
+                <p>Apresentar todos os números divisíveis por 4 que sejam menores que 200 (do-while).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio52()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 53</h2>
+                <p>Calcula valores e mostra o resultado obtido.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio53()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 54</h2>
+                <p>Efetuar o cálculo da quantidade de litros de combustível gasta em uma viagem.</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio54()">Iniciar</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content">
+                <h2>Exercício 55</h2>
+                <p>Apresenta o somatório dos valores pares existentes na faixa de 1 até 500 (do-while).</p>
+            </div>
+            <div class="btn">
+                <button onclick="exercicio55()">Iniciar</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <div class="contact">
+                <h4>Exercícios JS</h4>
+                <p>Aprendizado constante</p>
+                <div class="icons">
+                    <a href="https://www.linkedin.com/in/enzo-une/" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                    <a href="https://github.com/enzoune" target="_blank"><i class="bx bxl-github"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contato.enzoune@gmail.com" target="_blank"><i class="bx bxl-gmail"></i></a>
+                </div>
+            </div>
+            <div class="site-map">
+                <h5>Mapa do Site</h5>
+                <ul>
+                    <a href="index.html">
+                        <li>Início</li>
+                    </a>
+                    <a href="exerciciosLogicaJs.html">
+                        <li>Exercícios</li>
+                    </a>
+                    <!-- <a href="#">
+                        <li>Sobre</li>
+                    </a> -->
+                    <a href="#">
+                        <li>Contato</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="policy">
+                <h5>Legal</h5>
+                <ul>
+                    <a href="#">
+                        <li>Política de Privacidade</li>
+                    </a>
+                    <a href="#">
+                        <li>Termos de Serviços</li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+        <div class="copywrite">
+            <p>Copywrite &copy; 2026, Enzo Hideaki Une, Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/conversao_fahrenheit_celsius.js"></script>
+    <script src="js/volume_lata.js"></script>
+    <script src="js/distributiva.js"></script>
+    <script src="js/volume_caixa.js"></script>
+    <script src="js/quadrado_diferenca.js"></script>
+    <script src="js/conversao_dolar_real.js"></script>
+    <script src="js/conversao_real_dolar.js"></script>
+    <script src="js/soma_quadrado.js"></script>
+    <script src="js/quadrado_soma.js"></script>
+    <script src="js/diferenca_maior_menor.js"></script>
+    <script src="js/modulo_numero.js"></script>
+    <script src="js/equacao_bhaskara.js"></script>
+    <script src="js/divisiveis_2_3.js"></script>
+    <script src="js/maior_menor_5.js"></script>
+    <script src="js/faixa_permitida.js"></script>
+    <script src="js/maior_3.js"></script>
+    <script src="js/saudacao.js"></script>
+    <script src="js/tabuada_while.js"></script>
+    <script src="js/soma_cem_primeiros_while.js"></script>
+    <script src="js/soma_pares_while.js"></script>
+    <script src="js/impar_0_20.js"></script>
+    <script src="js/exponenciacao.js"></script>
+    <script src="js/resultado_potencia.js"></script>
+    <script src="js/fibonacci.js"></script>
+    <script src="js/celsius_fahrenheit_10.js"></script>
+    <script src="js/soma_media_10_valores.js"></script>
+    <script src="js/soma_media_pares_50_70.js"></script>
+    <script src="js/area_comodo_residencia.js"></script>
+    <script src="js/maior_menor_while.js"></script>
+    <script src="js/divisivel_4.js"></script>
+    <script src="js/graos_xadrez.js"></script>
+    <script src="js/fatorial.js"></script>
+    <script src="js/soma_fatorial.js"></script>
+    <script src="js/media_valores.js"></script>
+    <script src="js/fatorial_impares.js"></script>
+    <script src="js/maior_menor_do_while.js"></script>
+    <script src="js/divisao_inteira.js"></script>
+    <script src="js/soma_cem_primeiros_for.js"></script>
+    <script src="js/tabuada_for.js"></script>
+    <script src="js/soma_pares_for.js"></script>
+    <script src="js/impar_for.js"></script>
+    <script src="js/divisivel_4_for.js"></script>
+    <script src="js/exponenciacao_for.js"></script>
+    <script src="js/potencia_for.js"></script>
+    <script src="js/fibonacci_for.js"></script>
+    <script src="js/celsius_fahrenheit_10_for.js"></script>
+    <script src="js/fatorial_impares_for.js"></script>
+    <script src="js/vetor.js"></script>
+    <script src="js/quadrado_inteiros.js"></script>
+    <script src="js/quadrado_15_200.js"></script>
+    <script src="js/prestacao_atraso.js"></script>
+    <script src="js/if_ternario.js"></script> 
+    <script src="js/divisiveis_4_while.js"></script> 
+    <script src="js/calcula_valores.js"></script> 
+    <script src="js/viagem_combustivel.js"></script> 
+    <script src="js/media_valores.js"></script> 
+    <script src="js/soma_pares_do_while.js"></script> 
+    <!-- 
+    viagem_combustivel
+    -->
+</body>
+
+</html>
